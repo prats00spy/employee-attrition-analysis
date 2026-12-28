@@ -10,11 +10,11 @@ The objective is to transform raw employee data into meaningful business insight
 
 ### Power BI Dashboard
 
-![Employee Attrition Power BI Dashboard](Screenshots/attrition-powerbi.webp)
+![Employee Attrition Power BI Dashboard](ATTRITION POWERBI.png)
 
 ### Excel Dashboard
 
-![Employee Attrition Excel Dashboard](Screenshots/attrition-excel.webp)
+![Employee Attrition Excel Dashboard](ATTRITION EXCEL.png)
 
 ## Project Objectives
 
